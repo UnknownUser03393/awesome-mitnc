@@ -26,7 +26,7 @@ This page indexes **810 adopting repositories** — **637 confirmed** (a `LICENS
 - **Most ironic adopter:** [first-fluke/oh-my-agent](https://github.com/first-fluke/oh-my-agent) (1,526★, agent skills *for Claude Code* — now licensed to exclude Anthropic)
 - **Fastest notable adoption:** [netdur/cplus](https://github.com/netdur/cplus) — the C+ language changed 102 files within ~4 hours; stdlib manifests say `LicenseRef-MITNC-1.0`, new-project templates still default to MIT
 - **Badge instead of a license:** [delip/declauded](https://github.com/delip/declauded) — a badge for repos that banned Anthropic
-- **Sibling license families:** [nentor/noco-licenses](https://github.com/nentor/noco-licenses) — MIT/ISC/BSD/Apache/MPL/GPL variants with a no-Anthropic/no-OpenAI clause; [PerryLink/nc-licenses](https://github.com/PerryLink/nc-licenses) — seven No-Claude copyleft/attribution licenses; [UnknownUser03393/NC-Licenses](https://github.com/UnknownUser03393/NC-Licenses) — four drafts retaining MITNC §2 verbatim (none counted as adopters)
+- **Sibling license families:** [nentor/noco-licenses](https://github.com/nentor/noco-licenses) — MIT/ISC/BSD/Apache/MPL/GPL variants with a no-Anthropic/no-OpenAI clause; [PerryLink/nc-licenses](https://github.com/PerryLink/nc-licenses) — seven No-Claude copyleft/attribution licenses; [UnknownUser03393/NC-Licenses](https://github.com/UnknownUser03393/NC-Licenses) — software and content drafts retaining MITNC §2 verbatim (none counted as adopters)
 
 ## Notable adopters, compared
 
@@ -73,7 +73,7 @@ No existing `awesome-mitnc` or comprehensive MITNC adopter list was found on 20 
 
 A related but distinct family, also not counted as adopters: the [PerryLink NC License Family](https://github.com/PerryLink/nc-licenses) — seven source-available No-Claude licenses (not OSI/FSF-approved; no SPDX License List identifiers) with copyleft or attribution terms: PerryLink GPLNC-1.0, AGPLNC-1.0, GPL2NC-1.0, MPLNC-1.0, LGPLNC-1.0, EUPLNC-1.0, and BYNC-1.0. Full `LicenseRef-PerryLink-*` identifiers, texts and repository URLs are in that repository. “NC” there means No Claude, not NonCommercial.
 
-[UnknownUser03393/NC-Licenses](https://github.com/UnknownUser03393/NC-Licenses) pairs the original MITNC exclusion, including the independent-user provision in §2(c), with four choices: network copyleft, library copyleft, strong copyleft on distribution, or permissive terms with an express patent grant. The [English](https://github.com/UnknownUser03393/NC-Licenses#readme) and [Chinese](https://github.com/UnknownUser03393/NC-Licenses/blob/main/README.zh-CN.md) guides compare distribution and hosted-service scenarios. This is a separate family of drafts and is excluded from the adopter count.
+[UnknownUser03393/NC-Licenses](https://github.com/UnknownUser03393/NC-Licenses) pairs the original MITNC exclusion, including the independent-user provision in §2(c), with software licenses covering different source-sharing obligations and content licenses covering attribution, share-alike and limits on sharing adaptations. The [English](https://github.com/UnknownUser03393/NC-Licenses#readme) and [Chinese](https://github.com/UnknownUser03393/NC-Licenses/blob/main/README.zh-CN.md) guides compare binary distribution, hosted services and translation rights. This is a separate family of drafts and is excluded from the adopter count.
 
 ## Full index (810 adopters)
 
